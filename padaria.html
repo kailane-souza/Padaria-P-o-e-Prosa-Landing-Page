@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pão & Prosa | Pães Quentinhos e Frescos!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <h1 class="logo">Pão & Prosa</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+            <h2>Pães quentinhos e frescos todos os dias!</h2>
+            <p>Tradição e sabor que tornam o seu dia mais gostoso.</p>
+            <a href="#produtos" class="btn">Conheça Nossos Destaques</a>
+        </div>
+    </section>
+
+    <section id="produtos" class="produtos-section">
+        <div class="container">
+            <h2>🥖 Nossos Destaques</h2>
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <h3>Pão Francês Rústico</h3>
+                    <p>Feito com fermentação natural e assado em forno de pedra. Casca crocante e miolo macio.</p>
+                </div>
+                <div class="produto-card">
+                    <h3>Bolo de Fubá Cremoso</h3>
+                    <p>A receita de família do Seu Joaquim, perfeita para acompanhar um café coado na hora.</p>
+                </div>
+                <div class="produto-card">
+                    <h3>Croissant de Chocolate</h3>
+                    <p>Massa folhada, amanteigada e recheio de chocolate belga. Uma explosão de sabor!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre-section">
+        <div class="container sobre-content">
+            <h2>👨‍🍳 Sobre Nós</h2>
+            <p>A Pão & Prosa nasceu há 20 anos do sonho do Seu Joaquim de levar o pão mais fresco e saboroso para a vizinhança. Em nosso espaço acolhedor, a tradição de fazer pães de forma artesanal se une à satisfação de receber cada cliente como um amigo. Não vendemos apenas pão, vendemos carinho, história e uma boa prosa!</p>
+            <p class="horario">Horário de Funcionamento:Seg. a Sáb., das 6h às 18h.</p>
+        </div>
+    </section>
+
+    <section id="contato" class="contato-section">
+        <div class="container">
+            <h2>✉️ Fale Conosco</h2>
+            <form id="contato-form" class="contato-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required minlength="2" placeholder="Seu nome completo">
+                    <div class="error-message" id="nome-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required placeholder="seu.email@exemplo.com">
+                    <div class="error-message" id="email-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem/Dúvida:</label>
+                    <textarea id="mensagem" name="mensagem" required minlength="10" placeholder="Digite sua mensagem ou pedido de encomenda aqui..."></textarea>
+                    <div class="error-message" id="mensagem-error"></div>
+                </div>
+                <button type="submit" class="btn btn-submit">Enviar Mensagem</button>
+            </form>
+            <p id="form-feedback" class="form-feedback"></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Pão & Prosa. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a> | 
+                <a href="#">Facebook</a> | 
+                <span>Telefone: (99) 9999-9999</span>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTopBtn" title="Voltar ao Topo">🔝</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
